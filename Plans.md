@@ -3,3 +3,4 @@
 * Virus joka tuhoaa niitä
 * ~~Kakku (Tavallinen)~~(DONE)
 * ~~Kakku (Räjähtävä)~~(DONE)
+* Mokkapaloja

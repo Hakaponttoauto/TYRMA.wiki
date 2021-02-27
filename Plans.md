@@ -7,3 +7,6 @@
 * Weleho
 * Morkon ruumiin reppuun laittaminen ja sille jokin tarkoitus (Syöminen???)
 * Lisää taikajuomia
+* Arkkuja
+* Lisää variaatiota eri tasoihin (Luolia, rikkinäisiä kaivoksia/tyrmiä, ulkomaailma?)
+* 

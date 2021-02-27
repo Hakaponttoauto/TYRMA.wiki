@@ -4,3 +4,4 @@
 * ~~Kakku (Tavallinen)~~(DONE)
 * ~~Kakku (Räjähtävä)~~(DONE)
 * Mokkapaloja
+* Weleho

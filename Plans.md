@@ -5,3 +5,5 @@
 * ~~Kakku (Räjähtävä)~~(DONE)
 * Mokkapaloja
 * Weleho
+* Morkon ruumiin reppuun laittaminen ja sille jokin tarkoitus (Syöminen???)
+* Lisää taikajuomia

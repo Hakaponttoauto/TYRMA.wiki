@@ -9,4 +9,4 @@
 * Lisää taikajuomia
 * ~~Arkkuja~~
 * Lisää variaatiota eri tasoihin (Luolia, rikkinäisiä kaivoksia/tyrmiä, ulkomaailma?)
-* 
+* Sauva
